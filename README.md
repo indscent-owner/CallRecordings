@@ -16,7 +16,7 @@ A small Android app that gives Samsung's built-in call recordings a proper home:
 Samsung saves call recordings as `.m4a` files named like this:
 
 ```
-Call Sharon Wifey_261201_200413.m4a
+Call Christelle Wifey_261201_200413.m4a
      └── contact ──┘  └yymmdd┘ └hhmmss┘
 ```
 
