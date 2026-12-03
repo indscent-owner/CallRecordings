@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1E5BD8</color>
+
+    <!-- Light mode -->
+    <color name="bg">#FFFBFE</color>
+    <color name="row_a">#FFFBFE</color>
+    <color name="row_b">#F3EDF7</color>
+    <color name="row_active">#E8DEF8</color>
+    <color name="header_bg">#ECE6F0</color>
+    <color name="dialog_bg">#F3EDF7</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="accent">#6750A4</color>
+    <color name="on_accent">#FFFFFF</color>
+</resources>

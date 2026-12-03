@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode: status bar, toolbar and list all share the same dark background -->
+    <color name="bg">#141218</color>
+    <color name="row_a">#141218</color>
+    <color name="row_b">#1D1B20</color>
+    <color name="row_active">#2D2A3E</color>
+    <color name="header_bg">#211F26</color>
+    <color name="dialog_bg">#2B2930</color>
+    <color name="text_primary">#E6E0E9</color>
+    <color name="text_secondary">#CAC4D0</color>
+    <color name="accent">#D0BCFF</color>
+    <color name="on_accent">#381E72</color>
+</resources>
